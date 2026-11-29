@@ -35,4 +35,4 @@ print_a_line(current_line, current_file)
 current_line = current_line + 1
 print_a_line(current_line, current_file)
 
-# result of running:
+# result of running: all I can say is that test.txt and test2.txt are not the correct ones
