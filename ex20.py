@@ -6,6 +6,7 @@ script, input_file = argv
 
 # print them all
 def print_all(f):
+    # print the read file.
     print(f.read())
 
 def rewind(f):
